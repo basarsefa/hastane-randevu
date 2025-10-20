@@ -1,0 +1,17 @@
+C:\Users\basar\OneDrive\Masaüstü\C# Projeler\HastaneRandevu\HastaneRandevu\obj\Debug\HastaneRandevu.csproj.AssemblyReference.cache
+C:\Users\basar\OneDrive\Masaüstü\C# Projeler\HastaneRandevu\HastaneRandevu\obj\Debug\HastaneRandevu.FrmGirisler.resources
+C:\Users\basar\OneDrive\Masaüstü\C# Projeler\HastaneRandevu\HastaneRandevu\obj\Debug\HastaneRandevu.FrmHastaDetay.resources
+C:\Users\basar\OneDrive\Masaüstü\C# Projeler\HastaneRandevu\HastaneRandevu\obj\Debug\HastaneRandevu.FrmHastaGiris.resources
+C:\Users\basar\OneDrive\Masaüstü\C# Projeler\HastaneRandevu\HastaneRandevu\obj\Debug\HastaneRandevu.Properties.Resources.resources
+C:\Users\basar\OneDrive\Masaüstü\C# Projeler\HastaneRandevu\HastaneRandevu\obj\Debug\HastaneRandevu.csproj.GenerateResource.cache
+C:\Users\basar\OneDrive\Masaüstü\C# Projeler\HastaneRandevu\HastaneRandevu\obj\Debug\HastaneRandevu.csproj.CoreCompileInputs.cache
+C:\Users\basar\OneDrive\Masaüstü\C# Projeler\HastaneRandevu\HastaneRandevu\bin\Debug\HastaneRandevu.exe.config
+C:\Users\basar\OneDrive\Masaüstü\C# Projeler\HastaneRandevu\HastaneRandevu\bin\Debug\HastaneRandevu.exe
+C:\Users\basar\OneDrive\Masaüstü\C# Projeler\HastaneRandevu\HastaneRandevu\bin\Debug\HastaneRandevu.pdb
+C:\Users\basar\OneDrive\Masaüstü\C# Projeler\HastaneRandevu\HastaneRandevu\obj\Debug\HastaneRandevu.exe
+C:\Users\basar\OneDrive\Masaüstü\C# Projeler\HastaneRandevu\HastaneRandevu\obj\Debug\HastaneRandevu.pdb
+C:\Users\basar\OneDrive\Masaüstü\C# Projeler\HastaneRandevu\HastaneRandevu\obj\Debug\HastaneRandevu.FrmRandevuAlma.resources
+C:\Users\basar\OneDrive\Masaüstü\C# Projeler\HastaneRandevu\HastaneRandevu\obj\Debug\HastaneRandevu.frmAktifRandevu.resources
+C:\Users\basar\OneDrive\Masaüstü\C# Projeler\HastaneRandevu\HastaneRandevu\obj\Debug\HastaneRandevu.frmKisiselBilgi.resources
+C:\Users\basar\OneDrive\Masaüstü\C# Projeler\HastaneRandevu\HastaneRandevu\obj\Debug\HastaneRandevu.frmBilgileriDuzenle.resources
+C:\Users\basar\OneDrive\Masaüstü\C# Projeler\HastaneRandevu\HastaneRandevu\obj\Debug\HastaneRandevu.frmRandevuAtama.resources

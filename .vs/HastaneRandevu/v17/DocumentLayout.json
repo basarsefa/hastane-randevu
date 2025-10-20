@@ -1,0 +1,302 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|c:\\users\\basar\\onedrive\\masa\u00FCst\u00FC\\c# projeler\\hastanerandevu\\hastanerandevu\\frmrandevuatama.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|solutionrelative:hastanerandevu\\frmrandevuatama.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\hastanerandevu\\frmrandevuatama.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|solutionrelative:hastanerandevu\\frmrandevuatama.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\hastanerandevu\\frmaktifrandevu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|solutionrelative:hastanerandevu\\frmaktifrandevu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\hastanerandevu\\sqlbaglantisi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|solutionrelative:hastanerandevu\\sqlbaglantisi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\hastanerandevu\\frmhastadetay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|solutionrelative:hastanerandevu\\frmhastadetay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\hastanerandevu\\frmhastadetay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|solutionrelative:hastanerandevu\\frmhastadetay.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\hastanerandevu\\frmaktifrandevu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|solutionrelative:hastanerandevu\\frmaktifrandevu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\hastanerandevu\\frmbilgileriduzenle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|solutionrelative:hastanerandevu\\frmbilgileriduzenle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\hastanerandevu\\frmbilgileriduzenle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|solutionrelative:hastanerandevu\\frmbilgileriduzenle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\hastanerandevu\\frmkisiselbilgi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|solutionrelative:hastanerandevu\\frmkisiselbilgi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\hastanerandevu\\frmkisiselbilgi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|solutionrelative:hastanerandevu\\frmkisiselbilgi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\hastanerandevu\\frmrandevualma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|solutionrelative:hastanerandevu\\frmrandevualma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\hastanerandevu\\frmrandevualma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|solutionrelative:hastanerandevu\\frmrandevualma.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\hastanerandevu\\frmgirisler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|solutionrelative:hastanerandevu\\frmgirisler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\hastanerandevu\\frmgirisler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|solutionrelative:hastanerandevu\\frmgirisler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\hastanerandevu\\frmhastagiris.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|solutionrelative:hastanerandevu\\frmhastagiris.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\hastanerandevu\\frmhastagiris.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|solutionrelative:hastanerandevu\\frmhastagiris.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\hastanerandevu\\frmhastagiris.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2AA5FE5F-7B96-4DEE-8584-26CF8653212C}|HastaneRandevu\\HastaneRandevu.csproj|solutionrelative:hastanerandevu\\frmhastagiris.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "sqlbaglantisi.cs",
+              "DocumentMoniker": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\sqlbaglantisi.cs",
+              "RelativeDocumentMoniker": "HastaneRandevu\\sqlbaglantisi.cs",
+              "ToolTip": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\sqlbaglantisi.cs",
+              "RelativeToolTip": "HastaneRandevu\\sqlbaglantisi.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAABEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-26T12:15:49.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmAktifRandevu.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\frmAktifRandevu.cs",
+              "RelativeDocumentMoniker": "HastaneRandevu\\frmAktifRandevu.cs",
+              "ToolTip": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\frmAktifRandevu.cs [Tasar\u0131m]",
+              "RelativeToolTip": "HastaneRandevu\\frmAktifRandevu.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-26T11:58:41.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmBilgileriDuzenle.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\frmBilgileriDuzenle.cs",
+              "RelativeDocumentMoniker": "HastaneRandevu\\frmBilgileriDuzenle.cs",
+              "ToolTip": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\frmBilgileriDuzenle.cs [Tasar\u0131m]",
+              "RelativeToolTip": "HastaneRandevu\\frmBilgileriDuzenle.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-26T11:55:43.848Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmBilgileriDuzenle.cs",
+              "DocumentMoniker": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\frmBilgileriDuzenle.cs",
+              "RelativeDocumentMoniker": "HastaneRandevu\\frmBilgileriDuzenle.cs",
+              "ToolTip": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\frmBilgileriDuzenle.cs",
+              "RelativeToolTip": "HastaneRandevu\\frmBilgileriDuzenle.cs",
+              "ViewState": "AQIAACQAAAAAAAAAAAAYwDQAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-26T01:40:18.907Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmAktifRandevu.cs",
+              "DocumentMoniker": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\frmAktifRandevu.cs",
+              "RelativeDocumentMoniker": "HastaneRandevu\\frmAktifRandevu.cs",
+              "ToolTip": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\frmAktifRandevu.cs",
+              "RelativeToolTip": "HastaneRandevu\\frmAktifRandevu.cs",
+              "ViewState": "AQIAACkAAAAAAAAAAAAgwDkAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-26T01:40:09.395Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "frmKisiselBilgi.cs",
+              "DocumentMoniker": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\frmKisiselBilgi.cs",
+              "RelativeDocumentMoniker": "HastaneRandevu\\frmKisiselBilgi.cs",
+              "ToolTip": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\frmKisiselBilgi.cs",
+              "RelativeToolTip": "HastaneRandevu\\frmKisiselBilgi.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAYwCgAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-26T01:33:08.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmKisiselBilgi.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\frmKisiselBilgi.cs",
+              "RelativeDocumentMoniker": "HastaneRandevu\\frmKisiselBilgi.cs",
+              "ToolTip": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\frmKisiselBilgi.cs [Tasar\u0131m]",
+              "RelativeToolTip": "HastaneRandevu\\frmKisiselBilgi.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-26T01:33:07.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmHastaDetay.cs",
+              "DocumentMoniker": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\FrmHastaDetay.cs",
+              "RelativeDocumentMoniker": "HastaneRandevu\\FrmHastaDetay.cs",
+              "ToolTip": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\FrmHastaDetay.cs",
+              "RelativeToolTip": "HastaneRandevu\\FrmHastaDetay.cs",
+              "ViewState": "AQIAACQAAAAAAAAAAAAcwC0AAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-26T00:42:53.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmRandevuAtama.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\frmRandevuAtama.cs",
+              "RelativeDocumentMoniker": "HastaneRandevu\\frmRandevuAtama.cs",
+              "ToolTip": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\frmRandevuAtama.cs [Tasar\u0131m]",
+              "RelativeToolTip": "HastaneRandevu\\frmRandevuAtama.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-26T00:37:02.055Z",
+              "EditorCaption": " [Tasar\u0131m]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmRandevuAtama.cs",
+              "DocumentMoniker": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\frmRandevuAtama.cs",
+              "RelativeDocumentMoniker": "HastaneRandevu\\frmRandevuAtama.cs",
+              "ToolTip": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\frmRandevuAtama.cs",
+              "RelativeToolTip": "HastaneRandevu\\frmRandevuAtama.cs",
+              "ViewState": "AQIAAGAAAAAAAAAAAAAkwGQAAABDAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-26T00:34:24.316Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FrmRandevuAlma.cs",
+              "DocumentMoniker": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\FrmRandevuAlma.cs",
+              "RelativeDocumentMoniker": "HastaneRandevu\\FrmRandevuAlma.cs",
+              "ToolTip": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\FrmRandevuAlma.cs",
+              "RelativeToolTip": "HastaneRandevu\\FrmRandevuAlma.cs",
+              "ViewState": "AQIAADwAAAAAAAAAAAAowEcAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-25T23:27:25.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "FrmRandevuAlma.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\FrmRandevuAlma.cs",
+              "RelativeDocumentMoniker": "HastaneRandevu\\FrmRandevuAlma.cs",
+              "ToolTip": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\FrmRandevuAlma.cs [Tasar\u0131m]",
+              "RelativeToolTip": "HastaneRandevu\\FrmRandevuAlma.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-25T23:27:23.538Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "FrmGirisler.cs",
+              "DocumentMoniker": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\FrmGirisler.cs",
+              "RelativeDocumentMoniker": "HastaneRandevu\\FrmGirisler.cs",
+              "ToolTip": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\FrmGirisler.cs",
+              "RelativeToolTip": "HastaneRandevu\\FrmGirisler.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-25T21:20:18.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FrmHastaDetay.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\FrmHastaDetay.cs",
+              "RelativeDocumentMoniker": "HastaneRandevu\\FrmHastaDetay.cs",
+              "ToolTip": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\FrmHastaDetay.cs [Tasar\u0131m]",
+              "RelativeToolTip": "HastaneRandevu\\FrmHastaDetay.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-24T21:58:01.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FrmHastaGiris.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\FrmHastaGiris.Designer.cs",
+              "RelativeDocumentMoniker": "HastaneRandevu\\FrmHastaGiris.Designer.cs",
+              "ToolTip": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\FrmHastaGiris.Designer.cs",
+              "RelativeToolTip": "HastaneRandevu\\FrmHastaGiris.Designer.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAuwGQAAAA8AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-24T21:49:41.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "FrmHastaGiris.cs",
+              "DocumentMoniker": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\FrmHastaGiris.cs",
+              "RelativeDocumentMoniker": "HastaneRandevu\\FrmHastaGiris.cs",
+              "ToolTip": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\FrmHastaGiris.cs",
+              "RelativeToolTip": "HastaneRandevu\\FrmHastaGiris.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAAAwB4AAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-24T21:48:52.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "FrmHastaGiris.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\FrmHastaGiris.cs",
+              "RelativeDocumentMoniker": "HastaneRandevu\\FrmHastaGiris.cs",
+              "ToolTip": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\FrmHastaGiris.cs [Tasar\u0131m]",
+              "RelativeToolTip": "HastaneRandevu\\FrmHastaGiris.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-24T21:46:57.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "FrmGirisler.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\FrmGirisler.cs",
+              "RelativeDocumentMoniker": "HastaneRandevu\\FrmGirisler.cs",
+              "ToolTip": "C:\\Users\\basar\\OneDrive\\Masa\u00FCst\u00FC\\C# Projeler\\HastaneRandevu\\HastaneRandevu\\FrmGirisler.cs [Tasar\u0131m]",
+              "RelativeToolTip": "HastaneRandevu\\FrmGirisler.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-24T21:42:08.969Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
